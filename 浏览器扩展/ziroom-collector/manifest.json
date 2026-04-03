@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "自如房源收集器",
+  "version": "1.0.0",
+  "description": "浏览自如租房时自动采集房源信息，含价格反爬解析，存储到IndexedDB，支持导出",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["*://*.ziroom.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.ziroom.com/z/*"],
+      "js": ["db.js", "extractor.js", "content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

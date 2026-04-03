@@ -1,0 +1,75 @@
+/* panel.css - 闲鱼收集器浮动面板 */
+
+#goofish-collector-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 260px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #333;
+  overflow: hidden;
+  user-select: none;
+  transition: box-shadow 0.2s;
+}
+#goofish-collector-panel:hover {
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.2);
+}
+
+.gfc-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #fff;
+  cursor: move;
+}
+.gfc-icon { font-size: 16px; margin-right: 6px; }
+.gfc-title { flex: 1; font-size: 13px; font-weight: 600; letter-spacing: 0.5px; }
+.gfc-toggle {
+  background: rgba(255,255,255,0.2); border: none; color: #fff;
+  width: 24px; height: 24px; border-radius: 6px; cursor: pointer;
+  font-size: 14px; display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s;
+}
+.gfc-toggle:hover { background: rgba(255,255,255,0.35); }
+
+.gfc-body { padding: 12px; transition: all 0.2s ease; }
+.gfc-body.gfc-hidden { display: none; }
+
+.gfc-stats { display: flex; gap: 8px; margin-bottom: 10px; }
+.gfc-stat {
+  flex: 1; text-align: center; background: #fffbeb;
+  border-radius: 8px; padding: 8px 4px;
+}
+.gfc-stat-num { display: block; font-size: 20px; font-weight: 700; color: #d97706; }
+.gfc-stat-label { display: block; font-size: 11px; color: #92400e; margin-top: 2px; }
+
+.gfc-log {
+  background: #fefce8; border: 1px solid #fde68a; border-radius: 6px;
+  padding: 6px 8px; max-height: 100px; overflow-y: auto; margin-bottom: 10px;
+  font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 11px; line-height: 1.5;
+}
+.gfc-log-line { color: #78350f; word-break: break-all; }
+.gfc-log-line:last-child { color: #b45309; font-weight: 500; }
+
+.gfc-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.gfc-btn {
+  flex: 1; min-width: 0; padding: 7px 8px;
+  border: 1px solid #fde68a; border-radius: 6px;
+  background: #fff; color: #92400e; font-size: 12px;
+  cursor: pointer; white-space: nowrap; transition: all 0.15s;
+}
+.gfc-btn:hover { background: #fffbeb; border-color: #f59e0b; }
+.gfc-btn-primary {
+  background: #f59e0b; color: #fff; border-color: #f59e0b;
+  flex-basis: 100%; margin-bottom: 4px;
+}
+.gfc-btn-primary:hover { background: #d97706; }
+
+.gfc-log::-webkit-scrollbar { width: 4px; }
+.gfc-log::-webkit-scrollbar-thumb { background: #fbbf24; border-radius: 2px; }

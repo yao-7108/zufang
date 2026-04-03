@@ -1,0 +1,124 @@
+/* panel.css - Wellcee 浮动面板（绿色主题） */
+
+#wellcee-collector-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 280px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #333;
+  overflow: hidden;
+  user-select: none;
+}
+
+#wellcee-collector-panel:hover {
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.2);
+}
+
+.wcc-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #2db6b5, #20a3a2);
+  color: #fff;
+  cursor: move;
+}
+
+.wcc-icon { font-size: 16px; margin-right: 6px; }
+
+.wcc-title {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.wcc-toggle {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: #fff;
+  width: 24px; height: 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wcc-toggle:hover { background: rgba(255,255,255,0.35); }
+
+.wcc-body { padding: 12px; }
+.wcc-body.wcc-hidden { display: none; }
+
+.wcc-stats { display: flex; gap: 8px; margin-bottom: 10px; }
+
+.wcc-stat {
+  flex: 1;
+  text-align: center;
+  background: #f0fdfa;
+  border-radius: 8px;
+  padding: 8px 4px;
+}
+
+.wcc-stat-num {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0d9488;
+}
+
+.wcc-stat-label {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.wcc-log {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 8px;
+  max-height: 100px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.wcc-log-line { color: #475569; word-break: break-all; }
+.wcc-log-line:last-child { color: #0d9488; font-weight: 500; }
+
+.wcc-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.wcc-btn {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: #fff;
+  color: #334155;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.wcc-btn:hover { background: #f1f5f9; }
+
+.wcc-btn-primary {
+  background: #0d9488;
+  color: #fff;
+  border-color: #0d9488;
+  flex-basis: 100%;
+  margin-bottom: 4px;
+}
+.wcc-btn-primary:hover { background: #0f766e; }
+
+.wcc-log::-webkit-scrollbar { width: 4px; }
+.wcc-log::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 2px; }
